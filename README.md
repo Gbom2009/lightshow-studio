@@ -51,3 +51,4 @@ Use `--dry` to print the plan without sending anything, `--only derby` for one l
 - "Let Claude build the show": build in the app or copy a full prompt (rig, analysis, laser, MCP connection) for a Claude desktop session. Claude may programme the laser (never arm it).
 - `check_variety` and `get_laser_patterns` MCP tools; Settings > Laser patterns imports ILDA files by number.
 - 0.5.5: built-in catalogue of the 131 standard ShowNET ILDA patterns (number, look, animated or not), so Claude can pick laser patterns by shape without importing anything.
+- 0.5.6: laser catalogue now includes your own patterns 077-090 (text/logo/wipes).
