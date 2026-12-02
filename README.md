@@ -4,4 +4,4 @@
   `https://raw.githubusercontent.com/Gbom2009/lightshow-studio/main/lightstudio.zip`
 - `LightshowStudio-mac.zip` – full Mac app (first install only).
 
-Current version: 0.4.1
+Current version: 0.4.2
