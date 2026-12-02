@@ -45,3 +45,8 @@ Mac: the .app only overwrites an updated install when the .app itself carries a 
 `python tests/lamp_test.py` walks through every function of every connected lamp (Compar, Burst, Derby, Micro Spot; Flash and Wall wash with `--include-all`).
 Each new phase starts with Compar 1 flashing its ring red twice, then Compar 2 twice. Lasers and fog machines are never touched.
 Use `--dry` to print the plan without sending anything, `--only derby` for one lamp type, `--pause` to wait after each type.
+
+### 0.5.4
+- Waveform / drops / builds drifted up to 15 s on long tracks (energy curves were 10.77 values/s, now exactly 10/s). Old analyses are repaired automatically on load.
+- "Let Claude build the show": build in the app or copy a full prompt (rig, analysis, laser, MCP connection) for a Claude desktop session. Claude may programme the laser (never arm it).
+- `check_variety` and `get_laser_patterns` MCP tools; Settings > Laser patterns imports ILDA files by number.
