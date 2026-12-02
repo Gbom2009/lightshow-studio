@@ -50,3 +50,4 @@ Use `--dry` to print the plan without sending anything, `--only derby` for one l
 - Waveform / drops / builds drifted up to 15 s on long tracks (energy curves were 10.77 values/s, now exactly 10/s). Old analyses are repaired automatically on load.
 - "Let Claude build the show": build in the app or copy a full prompt (rig, analysis, laser, MCP connection) for a Claude desktop session. Claude may programme the laser (never arm it).
 - `check_variety` and `get_laser_patterns` MCP tools; Settings > Laser patterns imports ILDA files by number.
+- 0.5.5: built-in catalogue of the 131 standard ShowNET ILDA patterns (number, look, animated or not), so Claude can pick laser patterns by shape without importing anything.
