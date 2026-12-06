@@ -53,3 +53,4 @@ Use `--dry` to print the plan without sending anything, `--only derby` for one l
 - 0.5.5: built-in catalogue of the 131 standard ShowNET ILDA patterns (number, look, animated or not), so Claude can pick laser patterns by shape without importing anything.
 - 0.5.6: laser catalogue now includes your own patterns 077-090 (text/logo/wipes).
 - 0.5.7: Claude can ask questions first (none / general / everything incl. how to use the laser), chosen in the 'Let Claude build the show' dialog.
+- 0.5.8: more control for Claude: add_clips (batch), blip (1 ms+, floored to one DMX frame), get_clips, remove_clips; clips shorter than a frame are never lost.
