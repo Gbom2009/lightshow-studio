@@ -54,3 +54,4 @@ Use `--dry` to print the plan without sending anything, `--only derby` for one l
 - 0.5.6: laser catalogue now includes your own patterns 077-090 (text/logo/wipes).
 - 0.5.7: Claude can ask questions first (none / general / everything incl. how to use the laser), chosen in the 'Let Claude build the show' dialog.
 - 0.5.8: more control for Claude: add_clips (batch), blip (1 ms+, floored to one DMX frame), get_clips, remove_clips; clips shorter than a frame are never lost.
+- 0.5.9: tempo fix: tracker locking on 2/3 of the real tempo (117 instead of ~178 BPM on fast hardcore/DnB) is detected and corrected.
